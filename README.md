@@ -18,3 +18,77 @@ O `MoonLightShell` prioriza a legibilidade. Ele agrupa informações cruciais (s
 2. Abra seu arquivo de configuração do Fish:
    ```fish
    nano ~/.config/fish/config.fish
+3. Adicione a seguinte linha ao final do arquivo:
+    ```fish
+    oh-my-posh init fish --config ~/moon-light-shell.omp.json | source
+4. Salve (Ctrl+O, Enter) e saia (Ctrl+X).
+
+5. Reinicie o terminal ou digite:
+   ```fish
+   source ~/.config/fish/config.fish
+
+## ⚙️ Código do Tema
+A configuração é baseada em JSON e pode ser facilmente ajustada:
+ ```json
+    {
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "blocks": [
+    {
+      "alignment": "left",
+      "type": "prompt",
+      "segments": [
+        {
+          "background": "#333333",
+          "foreground": "#FEF9E7",
+          "style": "diamond",
+          "leading_diamond": "",
+          "trailing_diamond": "",
+          "template": " {{ .Icon }} ",
+          "type": "os"
+        },
+        {
+          "background": "#444444",
+          "foreground": "#FEF9E7",
+          "style": "powerline",
+          "powerline_symbol": "",
+          "template": " {{ .Path }} ",
+          "type": "path"
+        },
+        {
+          "background": "#FFF59D",
+          "foreground": "#111111",
+          "style": "powerline",
+          "powerline_symbol": "",
+          "template": "  {{ .HEAD }} ",
+          "type": "git"
+        }
+      ]
+    },
+    {
+      "alignment": "left",
+      "newline": true,
+      "type": "prompt",
+      "segments": [
+        {
+          "foreground": "#FFF59D",
+          "style": "plain",
+          "template": "❯ ",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "version": 2
+}
+```
+
+## 🛠️ Personalização
+Cores: Você pode alterar os valores hexadecimais (ex: #333333) para combinar com o seu papel de parede ou tema do editor de código.
+
+Criado com foco em simplicidade e estilo.
+
+
+---
+
+### Dica rápida:
+Como você já tem o código e o nome do arquivo, ao subir isso para o seu repositório no GitHub, esse `README.md` fará com que qualquer pessoa (ou você mesmo no futuro) saiba exatamente como instalar e configurar seu tema em segundos!
