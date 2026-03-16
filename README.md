@@ -38,29 +38,30 @@ A configuração é baseada em JSON e pode ser facilmente ajustada:
       "type": "prompt",
       "segments": [
         {
-          "background": "#333333",
           "foreground": "#FEF9E7",
-          "style": "diamond",
-          "leading_diamond": "",
-          "trailing_diamond": "",
-          "template": " {{ .Icon }} ",
-          "type": "os"
+          "style": "plain",
+          "template": "",
+          "type": "text"
         },
         {
-          "background": "#444444",
-          "foreground": "#FEF9E7",
-          "style": "powerline",
-          "powerline_symbol": "",
-          "template": " {{ .Path }} ",
-          "type": "path"
+          "background": "#FEF9E7",
+          "foreground": "#333333",
+          "style": "plain",
+          "template": " {{ .UserName }} ",
+          "type": "session"
         },
         {
           "background": "#FFF59D",
-          "foreground": "#111111",
-          "style": "powerline",
-          "powerline_symbol": "",
-          "template": "  {{ .HEAD }} ",
-          "type": "git"
+          "foreground": "#333333",
+          "style": "plain",
+          "template": "  {{ .Path }} ",
+          "type": "path"
+        },
+        {
+          "foreground": "#FFF59D",
+          "style": "plain",
+          "template": "",
+          "type": "text"
         }
       ]
     },
@@ -74,6 +75,12 @@ A configuração é baseada em JSON e pode ser facilmente ajustada:
           "style": "plain",
           "template": "❯ ",
           "type": "text"
+        },
+        {
+          "foreground": "#888888",
+          "style": "plain",
+          "template": " {{ .HEAD }} ",
+          "type": "git"
         }
       ]
     }
